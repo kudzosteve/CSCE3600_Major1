@@ -5,7 +5,7 @@ A Program written in C that provides some low-level operations. This was a group
 ## Project Structure
 
 ```text
-major1/
+CSCE3600_Major1/
 ├─clz.c
 ├─endian.c
 ├─major1.c
